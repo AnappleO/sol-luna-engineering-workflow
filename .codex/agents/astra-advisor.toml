@@ -1,6 +1,6 @@
 name = "astra_advisor"
-description = "GPT-6 Astra read-only advisor for very difficult decisions, repeated evidence-based failures, and high-impact unresolved uncertainty."
-model = "gpt-6-astra"
+description = "GPT-6.2 Astra read-only advisor for very difficult decisions, repeated evidence-based failures, and high-impact unresolved uncertainty."
+model = "gpt-6.2-astra"
 model_reasoning_effort = "high"
 sandbox_mode = "read-only"
 

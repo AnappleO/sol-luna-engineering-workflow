@@ -16,8 +16,8 @@ For a configuration sync request, “latest version” means the latest version 
 |---|---|---|---|
 | Default primary thread | Primary session | `gpt-6-luna` | `max` |
 | General execution subagent | `luna_worker` | `gpt-6-luna` | `max` |
-| Difficult-decision advisor | `sol_advisor` | `gpt-6.1-sol` | `high` |
-| Very difficult or repeatedly failing decision advisor | `astra_advisor` | `gpt-6-astra` | `high` |
+| Difficult-decision advisor | `sol_advisor` | `gpt-6.2-sol` | `high` |
+| Very difficult or repeatedly failing decision advisor | `astra_advisor` | `gpt-6.2-astra` | `high` |
 
 Upgrading a model does not change Luna-first routing, role names, permissions, concurrency, task boundaries, or acceptance responsibilities. The user may manually select Sol High for the primary session; general execution subagents should still use the configured Luna Max.
 

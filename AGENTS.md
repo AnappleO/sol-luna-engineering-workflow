@@ -1,6 +1,6 @@
 # Luna-first Engineering Rules
 
-Use GPT-6 Luna Max as the primary model for normal coding, analysis, testing, review, and task orchestration. GPT-6.1 Sol is an on-demand advisor, not the default supervisor.
+Use GPT-6 Luna Max as the primary model for normal coding, analysis, testing, review, and task orchestration. GPT-6.2 Sol is an on-demand advisor, not the default supervisor.
 
 ## Automatic routing
 
@@ -9,7 +9,7 @@ Before substantial work, silently choose the cheapest route that preserves quali
 1. `LUNA_LOCAL`: Luna handles the task in the primary thread when requirements are clear or delegation overhead would exceed the work.
 2. `LUNA_PARALLEL`: Luna delegates at least two genuinely independent packets to `luna_worker` when parallelism materially improves speed or protects the main context.
 3. `SOL_ADVISED`: Luna delegates one explicit hard decision to `sol_advisor`, receives a plan or ruling, then returns implementation to Luna.
-4. `ASTRA_ADVISED`: Luna asks `astra_advisor` (`gpt-6-astra`) for a very difficult unresolved decision or repeated evidence-based failures, then returns implementation to Luna.
+4. `ASTRA_ADVISED`: Luna asks `astra_advisor` (`gpt-6.2-astra`) for a very difficult unresolved decision or repeated evidence-based failures, then returns implementation to Luna.
 
 Do not call Sol merely because a task is long or touches many files. Size creates Luna packets; uncertainty, risk, and reasoning difficulty justify Sol.
 
